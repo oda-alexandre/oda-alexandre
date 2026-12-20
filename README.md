@@ -111,7 +111,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/generated/github-activity.svg?v=8fd161898e35" alt="GitHub Activity · 365 Days">
+  <img src="./assets/generated/github-activity.svg?v=3df0927f6ed7" alt="GitHub Activity · 365 Days">
 </p>
 <!-- SECTION:GITHUB-STATS:CONTENT:END -->
 
